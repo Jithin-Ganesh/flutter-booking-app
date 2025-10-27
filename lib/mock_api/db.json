@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@staffapp.com",
+      "password": "123456",
+      "name": "Admin User"
+    }
+  ],
+  "passwordResets": [
+    {
+      "id": "9ec4",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T20:46:48.292396"
+    },
+    {
+      "id": "94b2",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T20:49:04.007656"
+    },
+    {
+      "id": "e98c",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T20:56:05.570742"
+    },
+    {
+      "id": "b371",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T20:56:45.979560"
+    },
+    {
+      "id": "b08a",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T21:03:56.533474"
+    },
+    {
+      "id": "5637",
+      "email": "jithinganesh@gmail.com",
+      "requestedAt": "2025-10-27T21:04:08.530369"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "roomNo": "101",
+      "guestName": "佐藤",
+      "date": "2025-10-25",
+      "status": "Checked In",
+      "details": "Sea View Room, 2 Nights"
+    },
+    {
+      "id": "2",
+      "roomNo": "204",
+      "guestName": "三宮",
+      "date": "2025-10-26",
+      "status": "Pending",
+      "details": "Deluxe Room, 1 Night"
+    },
+    {
+      "id": "3",
+      "roomNo": "405",
+      "guestName": "近藤",
+      "date": "2025-10-26",
+      "status": "Staying",
+      "details": "Deluxe Room, 1 Night"
+    },
+    {
+      "id": "4",
+      "roomNo": "408",
+      "guestName": "佐藤",
+      "date": "2025-10-26",
+      "status": "Checked out",
+      "details": "Deluxe Room, 1 Night"
+    }
+  ]
+}
