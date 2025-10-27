@@ -1,16 +1,39 @@
-# staff_app_new
+# Flutter Booking App
 
-A new Flutter project.
+A Flutter application that recreates the provided Figma design and integrates mock API-backed flows using **JSON Server**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
+- Splash screen → navigates to Login
+- Login with email & password (validation, loading, error states)
+- Forgot Password → mock POST request to `/passwordResets`
+- Booking list → search, date filter, pull-to-refresh
+- Booking details → view info, update booking status
+- Settings → user info and logout
+- Responsive design matching Figma
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧩 Tech Stack
+- Flutter 3.x+
+- Provider for state management
+- Dio/HTTP for API calls
+- JSON Server for mock backend
+- Clean architecture (Repository → State → UI)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🚀 Setup Instructions
+
+### Prerequisites
+- [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- [Node.js](https://nodejs.org/en/download/) (for JSON Server)
+- Git
+
+---
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Jithin-Ganesh/flutter-booking-app.git
+cd flutter-booking-app
