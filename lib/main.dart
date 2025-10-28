@@ -14,7 +14,7 @@ import 'package:intl/date_symbol_data_local.dart';
 String? apiBase;
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  apiBase = 'http://192.168.29.98:3000';
+  apiBase = 'http://127.0.0.1:3000';
   print('apibase value ${apiBase}');
   final api = ApiService(apiBase!);
   await initializeDateFormatting('ja_JP');
